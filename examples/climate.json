@@ -1,0 +1,8 @@
+{
+  "status": "ok",
+  "topic": "climate",
+  "run_date": "2026-12-18",
+  "feeds": ["https://feeds.bbci.co.uk/news/rss.xml", "https://www.nasa.gov/rss/dyn/breaking_news.rss"],
+  "matches": [{"title": "Five countries first to receive cash from UN loss and damage climate fund", "published": "2026-12-17T16:38:34Z", "source_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss", "feed_url": "https://feeds.bbci.co.uk/news/rss.xml"}],
+  "errors": []
+}

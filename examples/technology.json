@@ -1,0 +1,8 @@
+{
+  "status": "ok",
+  "topic": "technology",
+  "run_date": "2026-12-18",
+  "feeds": ["https://feeds.bbci.co.uk/news/rss.xml", "https://www.nasa.gov/rss/dyn/breaking_news.rss"],
+  "matches": [{"title": "NASA Updates Exploration Architecture to Align with Space Policy", "published": "2026-12-17T16:52:46Z", "source_url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/", "feed_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"}],
+  "errors": []
+}

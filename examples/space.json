@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "topic": "space",
+  "run_date": "2026-12-18",
+  "feeds": ["https://feeds.bbci.co.uk/news/rss.xml", "https://www.nasa.gov/rss/dyn/breaking_news.rss"],
+  "matches": [
+    {"title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control", "published": "2026-12-17T23:11:51Z", "source_url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/", "feed_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"},
+    {"title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles", "published": "2026-12-17T22:05:52Z", "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/", "feed_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"}
+  ],
+  "errors": []
+}
