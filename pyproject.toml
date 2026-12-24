@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Ravi Shanker Chaturvedi" }]
 requires-python = ">=3.10"
-keywords = ["news-watch", "rss", "atom", "news-monitoring", "media-monitoring", "topic-research", "brand-monitoring", "source-citations", "provenance", "ai-agents", "cli", "public-data", "influence-engine"]
+keywords = ["news-watch", "rss", "atom", "news-monitoring", "media-monitoring", "topic-research", "brand-monitoring", "source-citations", "provenance", "ai-agents", "cli", "public-data"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Environment :: Console",

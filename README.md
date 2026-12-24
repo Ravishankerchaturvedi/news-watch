@@ -4,8 +4,6 @@
 
 **Watch public RSS and Atom feeds for a brand or topic, with publication dates and a source URL for every match.**
 
-Part #07 of the Influence Engine parts series (Watch step).
-
 ## Problem
 
 News monitoring that returns a keyword hit without its date or article URL is hard for a person or agent to trust. `news-watch` reads public RSS/Atom feeds, matches a topic in the title or summary, and returns compact JSON with dated, citable items.
